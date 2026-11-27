@@ -146,11 +146,9 @@ npm run build      # production build in dist/
 
 ## 👥 Team
 
-- Fares Mostafa
-- Merna Hossam
-- Eman Ahmed ([@eman383](https://github.com/eman383))
-- Amr Obaia
-- Ahmed Zahran
+- [Fares Moustafa](https://github.com/faresmoustafa1)
+- [Eman Ahmed](https://github.com/eman383)
+- [Merna Hossam](https://github.com/mernahossamsabra-spec)
 
 ## 🤖 AI use
 

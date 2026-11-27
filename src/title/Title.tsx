@@ -64,7 +64,7 @@ const DATA_LINES = [
 ];
 
 /** The team, for the Credits screen. */
-const TEAM = ["Fares Mostafa", "Merna Hossam", "Eman Ahmed", "Amr Obaia", "Ahmed Zahran"];
+const TEAM = ["Fares Moustafa", "Eman Ahmed", "Merna Hossam"];
 
 const HOW: { icon: string; title: string; text: string }[] = [
   {
